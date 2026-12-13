@@ -69,3 +69,8 @@ Geliştirici sayfası, aynı Apple geliştirici hesabıyla (MEHMET SONMEZ, id 18
 - [ ] Oyunda: Ayarlar → Gizlilik Politikası / Kullanım Şartları / Bize Ulaşın / Diğer Oyunlar doğru yeri açıyor.
 - [ ] App Privacy cevapları 2. bölümle aynı.
 - [ ] TestFlight build'inden gelen olaylar Firebase → Analytics → DebugView'da görünüyor (Xcode'da `-FIRDebugEnabled` ekle).
+
+
+## Notary Simulator (Firebase Analytics; no ads)
+
+Bundle ID: `com.mekaxstudio.notersimulator`. Privacy: https://mekaxstudio.github.io/notarysimulator/privacy.html · Support/Marketing: https://mekaxstudio.github.io/notarysimulator/ · Privacy choices: https://mekaxstudio.github.io/notarysimulator/data-deletion.html · Turkish privacy: https://mekaxstudio.github.io/notarysimulator/privacy-tr.html. Verify final SDK configuration, consent and retention before publishing or submitting privacy labels. The other games' AdMob disclosure table does not apply to this title.
