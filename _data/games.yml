@@ -89,3 +89,11 @@
   tagline: Listen to your guests, pour, shake and serve, and pay off the bar's debt in thirty nights. 18+
   email: mekaxstudio@gmail.com
   app_store: ""
+
+- slug: notarysimulator
+  name: Notary Simulator
+  store_name: "Notary Simulator"
+  genre: Office simulation
+  tagline: Examine documents, make decisions and manage your own notary office across 24 shifts.
+  email: mekaxstudio@gmail.com
+  app_store: ""
