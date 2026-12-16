@@ -97,3 +97,11 @@
   tagline: Examine documents, make decisions and manage your own notary office across 24 shifts.
   email: mekaxstudio@gmail.com
   app_store: ""
+
+- slug: marketvendor
+  name: Market Vendor
+  store_name: "Market Vendor"
+  genre: Market simulation
+  tagline: Run your own stall at an open-air market. Weigh, bag and sell fresh produce, haggle and grow your business.
+  email: mekaxstudio@gmail.com
+  app_store: ""
